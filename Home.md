@@ -1,10 +1,10 @@
-# bootloops-statmech Wiki
+# replicant Wiki
 
 Last updated: 2026-11-06 (source branch: `main`)
 
 ## What this project is
 
-`bootloops-statmech` is the BootLoops harness for LLM-driven precision science, together with
+`replicant` (formerly `bootloops-statmech`) is the BootLoops harness for LLM-driven precision science, together with
 `replicant`, a package that runs published replica-method and cavity-method calculations of
 disordered systems as typed, recorded steps. Each step names its preconditions and its citation.
 A missing precondition stops the run with a named refusal, never a silent fallback. Every run

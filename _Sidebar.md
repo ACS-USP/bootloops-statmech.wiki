@@ -1,4 +1,4 @@
-## bootloops-statmech
+## replicant
 
 - [Home](Home)
 - [Architecture Overview](Architecture-Overview)

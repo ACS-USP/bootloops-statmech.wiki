@@ -13,7 +13,7 @@ If wiki is disabled, cloning/pushing `https://github.com/<owner>/<repo>.wiki.git
 ```bash
 # choose owner/repo
 OWNER=ACS-USP
-REPO=bootloops-statmech
+REPO=replicant
 
 rm -rf /tmp/${REPO}.wiki
 
@@ -32,7 +32,7 @@ Note: GitHub Wiki default branch is commonly `master`.
 
 Open:
 
-`https://github.com/ACS-USP/bootloops-statmech/wiki`
+`https://github.com/ACS-USP/replicant/wiki`
 
 Check:
 
