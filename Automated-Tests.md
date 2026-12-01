@@ -7,8 +7,8 @@
 
 | Tier | Command | Size | Time |
 |---|---|---|---|
-| Default | `python3 tools/replicant/selftest.py` | 881 tests | about 80 s (measured 78.39 s after two t -> oo pilots moved to `@slow`, load averages 8.36 at the start and 9.58 at the end; the 882 after the spectral first-step fix: 79.48 s, load 3.94-5.21; the 880 of the finite-N fix wave: 75.07 s, load 6.52-6.45; the 874 at 55fd208: 69.70 s, load 4.93-3.64; the 850 before the finite-N checks: 62.92 s, load 3.4-4.5; K8's 841 tests: 60.57 s / 60.56 s on clean exports, load 3.5-4.3) |
-| Full | `python3 tools/replicant/selftest.py --full` | adds 276 `@slow` tests (1157 in all) | about 49 min (last timed at ff1e62e, before the two pilots moved, 1156 tests: 1156 passed, 0 failed, 48 min 52 s (2931.87 s), load averages 3.72 at the start and 3.38 at the end) |
+| Default | `python3 tools/replicant/selftest.py` | 915 tests | about 80 s (measured 73.86 s for the 915 after the degree-2 final fix wave, 73.1 s user CPU, load not recorded; 75.32 s for the 914 of the degree-2 series, 73.8 s user CPU, 1-minute load averages 7.99 at the start and 8.35 at the end; the 881 after two t -> oo pilots moved to `@slow`: 78.39 s, load 8.36 at the start and 9.58 at the end; the 882 after the spectral first-step fix: 79.48 s, load 3.94-5.21; the 880 of the finite-N fix wave: 75.07 s, load 6.52-6.45; the 874 at 55fd208: 69.70 s, load 4.93-3.64; the 850 before the finite-N checks: 62.92 s, load 3.4-4.5; K8's 841 tests: 60.57 s / 60.56 s on clean exports, load 3.5-4.3) |
+| Full | `python3 tools/replicant/selftest.py --full` | adds 281 `@slow` tests (1196 in all) | about 51 min (timed at c0cb7d6: 1196 passed, 0 failed, 51 min 5 s (3064.52 s), load averages 3.86 at the start and 6.80 at the end) |
 | Repository | `python3 run_selftests.py replicant` | the default tier, through the repo runner | — |
 
 `@slow` (`testing.py`) is a plain function attribute that only `selftest.py` honours. **pytest
@@ -31,7 +31,7 @@ The slow tier contains:
 | Core, spec, composer, CLI | `test_core.py`, `test_compose.py`, `test_compose_rsb.py`, `test_cli.py`, `test_catalog.py`, `test_refdata.py` |
 | Level (a) | `test_derive.py`, `test_derive_ising.py`, `test_derive_rsb.py`, `test_solve*.py`, `test_replicon_derived.py`, `test_gauss*.py` |
 | Families | `test_sk.py`, `test_rem_pspin.py`, `test_perceptron*.py`, `test_hopfield.py`, `test_parisi.py`, `test_gardner_transition.py`, `test_margin_law.py`, `test_pinned.py`, `test_dense_memory.py` |
-| Cavity, CSP, inference | `test_cavity_*.py`, `test_xorsat.py`, `test_ksat.py`, `test_ldpc.py`, `test_spiked.py`, `test_sbm.py` |
+| Cavity, CSP, inference | `test_cavity_*.py`, `test_xorsat.py`, `test_xorsat_k2.py`, `test_cycles.py`, `test_ksat.py`, `test_ldpc.py`, `test_ldpc_l2.py`, `test_spiked.py`, `test_sbm.py` |
 | KZ notes (K1-K7) | `test_curie_weiss.py`, `test_rfim.py`, `test_random_matrix.py`; `test_bayes_scalar.py`, `test_bayes_identities.py`, `test_rem_condensation.py`; `test_factor_bp.py`, `test_potts_coloring.py`, `test_rfim_sparse.py`; `test_sbm_q.py`, `test_sbm_learn.py`, `test_nonbacktracking.py`; `test_spiked_diluted.py`, `test_wishart.py`, `test_asp.py`, `test_spiked_diluted_amp.py`, `test_asp_finite.py` (finite-N checks of the diluted AMP and ASP); `test_linear_gamp.py`, `test_lasso.py`, `test_cs.py`, `test_ridge_covariates.py`; `test_coloring_rsb.py`, `test_coloring_planted.py` |
 | AMP | `test_amp_sk.py`, `test_amp_route.py`, `test_gamp.py` |
 | Lattices, bounds, series | `test_lattice*.py`, `test_guerra.py`, `test_series.py` |
