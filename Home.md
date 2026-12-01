@@ -58,7 +58,7 @@ python3 -m replicant run perceptron --param alpha=1.5 --out /tmp/result.json --l
 - `tools/`: the other BootLoops toolkit packages, one directory per package, indexed by `tools/README.md`.
 - `toolkit/`: rosters and recipes (`ours/README.md`, `ours/RECIPES.md`, `external/TOOLS.md`).
 - `upgrades/`: the house engines shipped in full source (SOFIA.jl, Eichler.jl, the Leviathan Landau engine).
-- `docs/rem/`: the REM explanatory documents and their Lean files.
+- `docs/rem/`: the REM explanatory documents, their Lean files and the LaTeX build logs of `rem_replicant.tex` (base, b1.0, b2.5).
 - `docs/replicant/`: material for the paper appendix (the joint replicon of the pinned pair problem).
 - `docs/superpowers/`: design specs and implementation plans of the replicant extensions.
 - `docs/wiki/`: this wiki's source bundle.
